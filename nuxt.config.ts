@@ -12,6 +12,10 @@ export default defineNuxtConfig({
     '@pinia/nuxt'
   ],
 
+  imports: {
+    dirs: ['stores']
+  },
+
   devtools: {
     enabled: true
   },
@@ -19,6 +23,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   runtimeConfig: {
+    openaiKey: process.env.OPENAI_API_KEY,
     public: {
       apiBizhare: 'http://sandbox.bizharedev.id:17001'
     }
@@ -42,5 +47,8 @@ export default defineNuxtConfig({
         braceStyle: '1tbs'
       }
     }
+  },
+  pinia: {
+    storesDirs: []
   }
 })
