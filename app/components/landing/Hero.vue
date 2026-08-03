@@ -38,6 +38,7 @@ defineProps<{
           :light="global.picture?.light!"
           :dark="global.picture?.dark!"
           :alt="global.picture?.alt!"
+          :text="global.picture?.fallback"
         />
       </Motion>
     </template>
