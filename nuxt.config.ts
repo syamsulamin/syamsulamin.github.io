@@ -22,6 +22,33 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  runtimeConfig: {
+    openaiKey: process.env.OPENAI_API_KEY,
+    public: {
+      apiBizhare: 'http://sandbox.bizharedev.id:17001'
+    }
+  },
+
+  compatibilityDate: '2024-11-01',
+
+  nitro: {
+    prerender: {
+      routes: [
+        '/'
+      ],
+      crawlLinks: true
+    }
+  },
+
+  eslint: {
+    config: {
+      stylistic: {
+        commaDangle: 'never',
+        braceStyle: '1tbs'
+      }
+    }
+  },
+
   icon: {
     mode: 'svg',
     provider: 'server',
@@ -51,33 +78,6 @@ export default defineNuxtConfig({
         'simple-icons:nuxtdotjs',
         'simple-icons:vuedotjs'
       ]
-    }
-  },
-
-  runtimeConfig: {
-    openaiKey: process.env.OPENAI_API_KEY,
-    public: {
-      apiBizhare: 'http://sandbox.bizharedev.id:17001'
-    }
-  },
-
-  compatibilityDate: '2024-11-01',
-
-  nitro: {
-    prerender: {
-      routes: [
-        '/'
-      ],
-      crawlLinks: true
-    }
-  },
-
-  eslint: {
-    config: {
-      stylistic: {
-        commaDangle: 'never',
-        braceStyle: '1tbs'
-      }
     }
   },
   pinia: {
