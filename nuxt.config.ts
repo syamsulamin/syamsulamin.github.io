@@ -48,6 +48,38 @@ export default defineNuxtConfig({
       }
     }
   },
+
+  icon: {
+    mode: 'svg',
+    provider: 'server',
+    fallbackToApi: false,
+    collections: ['lucide', 'simple-icons'],
+    serverBundle: {
+      collections: ['lucide', 'simple-icons']
+    },
+    clientBundle: {
+      icons: [
+        'lucide:arrow-right',
+        'lucide:check-circle',
+        'lucide:chevron-left',
+        'lucide:file-text',
+        'lucide:folder',
+        'lucide:home',
+        'lucide:mail',
+        'lucide:mail-plus',
+        'lucide:moon',
+        'lucide:plus',
+        'lucide:search',
+        'lucide:sun',
+        'lucide:user',
+        'simple-icons:github',
+        'simple-icons:linkedin',
+        'simple-icons:nextdotjs',
+        'simple-icons:nuxtdotjs',
+        'simple-icons:vuedotjs'
+      ]
+    }
+  },
   pinia: {
     storesDirs: []
   }
