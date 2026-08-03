@@ -26,7 +26,7 @@ export default defineAppConfig({
     credits: `Built with Nuxt UI • © ${new Date().getFullYear()}`,
     colorMode: false,
     links: [{
-      'icon': 'i-lucide-linkedin',
+      'icon': 'i-simple-icons-linkedin',
       'to': 'https://www.linkedin.com/in/syamsul-amin',
       'target': '_blank',
       'aria-label': 'Syamsul Amin on LinkedIn'

@@ -8,7 +8,7 @@ hero:
     - label: "Mail Me"
       to: mailto:umaminzamin@gmail.com
       color: "neutral"
-      icon: "i-lucide-mail"
+      icon: "i-lucide-mail-plus"
   images:
     - src: /hero/random-1.avif
       alt: Random Image 1

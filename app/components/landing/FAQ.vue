@@ -41,7 +41,7 @@ const ui = {
     >
       <template #content="{ item }">
         <UAccordion
-          trailing-icon="lucide:plus"
+          trailing-icon="i-lucide-plus"
           :items="item.questions"
           :unmount-on-hide="false"
           :ui="{
