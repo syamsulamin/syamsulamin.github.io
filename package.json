@@ -10,6 +10,7 @@
     "postinstall": "nuxt prepare",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
+    "deps:check-deprecated": "node scripts/check-deprecated-dependencies.mjs",
     "checking": "pnpm run lint:fix && pnpm run typecheck",
     "typecheck": "nuxt typecheck"
   },
