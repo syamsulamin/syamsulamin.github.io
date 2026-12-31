@@ -1,0 +1,10 @@
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # Renovate handles regular version updates in this repository.
+    # Security pull requests use a separate GitHub-managed limit.
+    open-pull-requests-limit: 0

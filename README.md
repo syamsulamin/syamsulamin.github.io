@@ -52,3 +52,20 @@ Check out the [deployment documentation](https://nuxt.com/docs/getting-started/d
 ## Renovate integration
 
 Install [Renovate GitHub app](https://github.com/apps/renovate/installations/select_target) on your repository and you are good to go.
+
+## Dependabot security alerts
+
+Dependabot is configured for the root `package.json` and `pnpm-lock.yaml` in
+`.github/dependabot.yml`. Renovate continues to handle regular dependency
+updates, while Dependabot is limited to security updates.
+
+Enable these repository settings under **Settings → Advanced Security**:
+
+- Dependency graph
+- Dependabot alerts
+- Dependabot security updates
+
+When GitHub detects a vulnerability, it will show a warning under
+**Security → Dependabot alerts** with the affected dependency, severity, and
+recommended fixed version. If a security fix is available, Dependabot will
+also open a pull request that is checked by the existing CI workflow.
